@@ -1,0 +1,153 @@
+  LMB.ADDAST3.resources - Embedded, ContainedInManifestFile, 
+  LMB.AddBOOK.resources - Embedded, ContainedInManifestFile, 
+  LMB.AddSALE.resources - Embedded, ContainedInManifestFile, 
+  LMB.AddSAN.resources - Embedded, ContainedInManifestFile, 
+  LMB.addstu.resources - Embedded, ContainedInManifestFile, 
+  LMB.MyForm.resources - Embedded, ContainedInManifestFile, 
+ImageRuntimeVersion: v4.0.30319
+Assembly LMB, Version=0.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=None, flags=None
+Assembly System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class LMB.ADDAST3: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    System.Windows.Forms.TextBox TB_TIME : Public
+    System.Windows.Forms.TextBox TB_NBOOK : Public
+    System.Windows.Forms.Label label8 : Public
+    System.Windows.Forms.Label label7 : Public
+    System.Windows.Forms.TextBox textBox2 : Public
+    System.Windows.Forms.Label label2 : Public
+    System.Windows.Forms.Button BU_ADD : Public
+    System.Windows.Forms.Label label1 : Public
+Class LMB.AddBOOK: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    System.Windows.Forms.Label label2 : Public
+    System.Windows.Forms.TextBox textBox1 : Public
+    System.Windows.Forms.Label label1 : Public
+    System.Windows.Forms.Button BU_ADD : Public
+    System.Windows.Forms.TextBox TB_STU_N : Public
+    System.Windows.Forms.Label label36 : Public
+Class LMB.AddSALE: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    System.Windows.Forms.Label label2 : Public
+    System.Windows.Forms.TextBox textBox1 : Public
+    System.Windows.Forms.Label label1 : Public
+    System.Windows.Forms.Button BU_ADD : Public
+    System.Windows.Forms.TextBox TB_STU_N : Public
+    System.Windows.Forms.Label label36 : Public
+Class LMB.AddSAN: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    System.Windows.Forms.Label label36 : Public
+    System.Windows.Forms.TextBox TB_STU_N : Public
+    System.Windows.Forms.Button BU_ADD : Public
+    System.Windows.Forms.TextBox textBox1 : Public
+    System.Windows.Forms.Label label1 : Public
+    System.Windows.Forms.Label label2 : Public
+Class LMB.addstu: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    System.Windows.Forms.Button BU_ADD : Public
+    System.Windows.Forms.Label label36 : Public
+    System.Windows.Forms.Label label1 : Public
+    System.Windows.Forms.Label label2 : Public
+    System.Windows.Forms.Label label3 : Public
+    System.Windows.Forms.Label label4 : Public
+    System.Windows.Forms.Label label5 : Public
+    System.Windows.Forms.Label label6 : Public
+    System.Windows.Forms.Label label7 : Public
+    System.Windows.Forms.Label label8 : Public
+    System.Windows.Forms.TextBox TB_STU_N : Public
+    System.Windows.Forms.TextBox TB_AGE : Public
+    System.Windows.Forms.TextBox TB_FROM : Public
+    System.Windows.Forms.TextBox TB_N_U : Public
+    System.Windows.Forms.TextBox TB_N_SU : Public
+    System.Windows.Forms.TextBox TB_NU : Public
+    System.Windows.Forms.TextBox TB_NPHO : Public
+    System.Windows.Forms.TextBox TB_NBOOK : Public
+    System.Windows.Forms.TextBox TB_TIME : Public
+    System.Windows.Forms.Label label9 : Public
+Class LMB.MyForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    System.Windows.Forms.Panel panel8 : Public
+    System.Windows.Forms.Label label36 : Public
+    System.Windows.Forms.Label label39 : Public
+    System.Windows.Forms.Label label35 : Public
+    System.Windows.Forms.Label label45 : Public
+    System.Windows.Forms.Label label44 : Public
+    System.Windows.Forms.Label label43 : Public
+    System.Windows.Forms.Label label42 : Public
+    System.Windows.Forms.Label label41 : Public
+    System.Windows.Forms.Label label40 : Public
+    System.Windows.Forms.Panel panel10 : Public
+    System.Windows.Forms.Label label53 : Public
+    System.Windows.Forms.Label label54 : Public
+    System.Windows.Forms.Label label46 : Public
+    System.Windows.Forms.Panel panel11 : Public
+    System.Windows.Forms.Label label47 : Public
+    System.Windows.Forms.Label label48 : Public
+    System.Windows.Forms.Label label49 : Public
+    System.Windows.Forms.Panel panel12 : Public
+    System.Windows.Forms.Label label52 : Public
+    System.Windows.Forms.Label label57 : Public
+    System.Windows.Forms.Label label58 : Public
+    System.Windows.Forms.Panel panel14 : Public
+    System.Windows.Forms.Label label61 : Public
+    System.Windows.Forms.Label label62 : Public
+    System.Windows.Forms.Label label63 : Public
+    System.Windows.Forms.Panel panel16 : Public
+    System.Windows.Forms.Label label66 : Public
+    System.Windows.Forms.Label label67 : Public
+    System.Windows.Forms.Panel panel17 : Public
+    System.Windows.Forms.Label label71 : Public
+    System.Windows.Forms.Label label72 : Public
+    System.Windows.Forms.Panel panel18 : Public
+    System.Windows.Forms.Label label76 : Public
+    System.Windows.Forms.Label label77 : Public
+    System.Windows.Forms.Panel panel19 : Public
+    System.Windows.Forms.Label label81 : Public
+    System.Windows.Forms.Label label82 : Public
+    System.Windows.Forms.Panel panel21 : Public
+    System.Windows.Forms.Label label68 : Public
+    System.Windows.Forms.Panel panel22 : Public
+    System.Windows.Forms.Label label86 : Public
+    System.Windows.Forms.Label label87 : Public
+    System.Windows.Forms.Panel panel23 : Public
+    System.Windows.Forms.Label label90 : Public
+    System.Windows.Forms.Panel panel24 : Public
+    System.Windows.Forms.Label label94 : Public
+    System.Windows.Forms.Label label98 : Public
+    System.Windows.Forms.Label label73 : Public
+    System.Windows.Forms.Label label95 : Public
+    System.Windows.Forms.Panel panel26 : Public
+    System.Windows.Forms.Label label91 : Public
+    System.Windows.Forms.Label label99 : Public
+    System.Windows.Forms.Panel panel27 : Public
+    System.Windows.Forms.Label label102 : Public
+    System.Windows.Forms.Label label103 : Public
+    System.Windows.Forms.Panel panel28 : Public
+    System.Windows.Forms.Label label106 : Public
+    System.Windows.Forms.Label label107 : Public
+    System.Windows.Forms.Panel panel29 : Public
+    System.Windows.Forms.Label label110 : Public
+    System.Windows.Forms.Label label111 : Public

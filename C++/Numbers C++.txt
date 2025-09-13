@@ -1,0 +1,91 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+   
+			 char num[2];
+			 cout << "Enter a number from 20 to 99 : ";
+			 cin >>num[0]>>num[1];
+			 
+			         
+			         switch(num[0]){
+			         
+			         case '2' :
+			         cout << "Twenty ";
+			         break;
+			    
+			         case '3' :
+			         cout << "Thirty ";
+			         break;
+			  
+			         case '4' :
+			         cout << "Forty ";
+			         break;
+			
+			         case '5' :
+			         cout << "Fifty ";
+			         break;
+		
+			         case '6' :
+			         cout << "Sixty ";
+			         break;
+		
+			         case '7' :
+			         cout << "Seventy ";
+			         break;
+			   
+			         case '8' :
+			         cout << "Eighty ";
+			         break;
+			         
+			         case '9' :
+			         cout << "Ninety ";
+			         break;
+			         
+			         }
+
+
+			             switch(num[1]){
+	
+			         case '1' :
+			         cout << "One";
+			         break;
+			         
+			         case '2' :
+			         cout << "Tow";
+			         break;
+			    
+			         case '3' :
+			         cout << "Three";
+			         break;
+			  
+			         case '4' :
+			         cout << "four";
+			         break;
+			
+			         case '5' :
+			         cout << "five";
+			         break;
+		
+			         case '6' :
+			         cout << "six";
+			         break;
+		
+			         case '7' :
+			         cout << "seven";
+			         break;
+			   
+			         case '8' :
+			         cout << "eight";
+			         break;
+			         
+			         case '9' :
+			         cout << "nine";
+			         break;
+			         
+			         }
+	
+	
+
+    return 0;
+}

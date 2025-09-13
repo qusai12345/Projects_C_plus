@@ -1,0 +1,137 @@
+Qusai Maher Alzaghaibeh (L-DS-SH1) :
+----------------------------------------------------------------------------
+
+//Q1) //1):
+
+#include <iostream>
+using namespace std;
+int main() {
+ return 0;
+ }
+-----------------------------------------------------------------------------
+//Q1) //2)
+
+#include <iostream>
+using namespace std;
+
+int main(){
+
+double array[] = { 0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0,9.0 };
+double* nptr;
+nptr = &array[0];
+
+for (int i = 0; i < 10; i++)
+{
+    cout << *nptr + i << endl;//الازاحة
+
+}
+
+cout << endl;
+cout << endl;
+
+for (int i = 0; i < 10; i++) //الرمز السفلي
+{
+    cout << nptr[i]<< endl;
+
+}
+
+cout << endl;
+cout << nptr[4] << endl;
+
+cout << endl;
+cout << *nptr + 4 << endl;
+
+return 0;
+
+}
+
+-----------------------------------------------------------------------------
+
+ //Q2)
+
+#include <iostream>
+using namespace std;
+
+int length (const char *str){
+   
+   int i=0;
+   while(str[i] != NULL){
+       i++;
+   }
+   
+   cout << "length = " << i << endl;
+   return i;
+}
+
+int main() {
+    
+char x[ ] = "QusaiMaher";
+length(x);
+
+    return 0;
+}
+
+
+-----------------------------------------------------------------------------
+
+ //Q3)
+
+#include <iostream>
+using namespace std;
+
+void Replace (char *str, char f, char r){
+ 
+   int g=0;
+   while(str[g] != NULL){
+       if(str[g] == f) str[g]=r;
+       g++;
+   }
+   
+   
+   int i=0;
+    while(str[i] != NULL){
+       cout << str[i];
+       i++;
+       
+   }
+  
+}
+
+int main() {
+    
+char x[] ="Rafffatff";
+
+Replace (x, 'f', 'r');
+
+    return 0;
+}
+
+--------------------------------------------------------------------------
+
+  //Q4)
+
+#include <iostream>
+using namespace std;
+
+bool IsPalindrome (const char *str){
+    int i=0;
+    
+    while(str[i] != NULL){
+       i++;
+
+    return true;
+   }
+}
+
+
+int main() {
+    
+char x[] ="Qusai";
+
+
+    return 0;
+}
+
+
+
+

@@ -1,0 +1,172 @@
+#include<iostream>
+using namespace std;
+template<class type>
+struct node{
+	type data;
+	node<type>*next;
+	node<type>*back;
+};
+
+template<class type>
+class Doubly_LinkedList{
+
+private:
+	int counter;
+	node<type>*head;
+	node<type>*tail;
+
+public:
+Doubly_LinkedList(){
+		head = tail = NULL;
+		counter = 0;
+	}
+bool IsEmpty()
+{
+	return(head == NULL);
+	// if(head==NULL && tail==NULL && counter==0)
+	//return true;
+	//else return false;
+}
+
+void InsertLast(type element)
+{
+	node<type>*newnode = new node<type>;
+	newnode->data = element;
+	newnode->next = NULL;
+	newnode->back=NULL;
+	if (IsEmpty())
+		head = tail = newnode;
+	else
+	{
+		newnode->back = tail;
+		tail->next = newnode;
+		tail = newnode;
+	}
+	counter++;
+}
+int Length(){
+	return counter;
+}
+
+void Display()
+{
+	if (IsEmpty())
+	{
+		cout << "The Linked List Is Empty......" << endl;
+		return;
+	}
+	node<type>*current = head;
+	while (current != NULL)
+	{
+		cout << current->data << "   ";
+		current = current->next;
+	}
+	cout << endl;
+}
+
+void ReverseDisplay()
+{
+
+	if (IsEmpty())
+	{
+		cout << "The Linked List Is Empty......" << endl;
+		return;
+	}
+	node<type>*current = tail;
+	while (current != NULL)
+	{
+		cout << current->data << "   ";
+		current = current->back;
+	}
+	cout << endl;
+}
+
+void InsertFirst(type element)
+{
+	node<type>*newnode = new node<type>;
+	newnode->data = element;
+	newnode->back = NULL;
+	if (IsEmpty())
+	{
+		head = tail = newnode;
+		newnode->next = NULL;
+	}
+	else
+	{
+		newnode->next = head;
+		head->back = newnode;
+		head = newnode;
+	}
+	counter++;
+}
+void Insert(type element, int position)
+{
+	if (position<1 || position>counter + 1)
+	{
+		cout << "Invalid position ....." << endl;
+		return;
+	}
+	if (position == 1)
+		InsertFirst(element);
+	else if (position == counter + 1)
+		InsertLast(element);
+	else
+	{
+		node<type>*newnode = new node<type>;
+		newnode->data = element;
+		newnode->next=NULL;    newnode->back=NULL;
+		node<type>*current = head;
+		int i = 1;
+		while (i != position - 1)
+		{
+			current = current->next;
+			++i;
+		}
+	           
+		current->next->back = newnode;
+			newnode->next = current->next;
+			current->next = newnode;
+			newnode->back = current;
+		
+	}
+	counter++;
+}
+
+~Doubly_LinkedList()
+{
+	node<type>*current ;
+	while (head != NULL)
+	{
+		current = head;
+		head = head->next;
+		delete current;
+	}
+	head = tail = NULL;
+	counter = 0;
+}
+
+
+
+
+};
+
+void main()
+{
+	Doubly_LinkedList<int>l;
+	l.InsertLast(10);
+	l.InsertLast(11);
+	l.InsertLast(12);
+	cout << "To Print The Elements :  " ;
+	l.Display();
+	cout << "the length of dlinkedlist is : " << l.Length() << endl;
+	cout << "Print the element in reverse order :  " ;
+	l.ReverseDisplay();
+	cout << endl;
+	l.InsertFirst(40);
+	l.Display();
+	cout << endl;
+	cout << "Insert At Aparticular Position " << endl;
+	l.Insert(99, 2);
+	l.Display();
+	cout << endl;
+}

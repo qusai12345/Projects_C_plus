@@ -1,0 +1,9 @@
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\ATM\x64\Debug\ATM.vcxproj.AssemblyReference.cache
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\ATM\x64\Debug\ATM.vcxproj.SuggestedBindingRedirects.cache
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\ATM\x64\Debug\ATM.MyForm.resources
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\ATM\x64\Debug\ATM.vcxproj.GenerateResource.cache
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\ATM\x64\Debug\ATM.exe
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\ATM\x64\Debug\ATM.Form1.resources
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\ATM\x64\Debug\ATM.Form2.resources
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\ATM\x64\Debug\ATM.Form3.resources
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\ATM\x64\Debug\ATM.Form4.resources

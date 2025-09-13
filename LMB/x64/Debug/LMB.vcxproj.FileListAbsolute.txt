@@ -1,0 +1,10 @@
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\LMB\x64\Debug\LMB.vcxproj.AssemblyReference.cache
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\LMB\x64\Debug\LMB.vcxproj.SuggestedBindingRedirects.cache
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\LMB\x64\Debug\LMB.MyForm.resources
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\LMB\x64\Debug\LMB.vcxproj.GenerateResource.cache
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\LMB\x64\Debug\LMB.exe
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\LMB\x64\Debug\LMB.addstu.resources
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\LMB\x64\Debug\LMB.AddSAN.resources
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\LMB\x64\Debug\LMB.ADDAST3.resources
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\LMB\x64\Debug\LMB.AddBOOK.resources
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\LMB\x64\Debug\LMB.AddSALE.resources

@@ -1,0 +1,7 @@
+﻿  MyForm.cpp
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\GUI\MyForm.cpp(5,33): warning C4829: Possibly incorrect parameters to function main. Consider 'int main(Platform::Array<Platform::String^>^ argv)'
+C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\GUI\MyForm.cpp(7,15): warning C4551: function call missing argument list
+  .NETFramework,Version=v4.7.2.AssemblyAttributes.cpp
+  Generating Code...
+  MyForm.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  GUI.vcxproj -> C:\Users\Qusai Alzaghaibeh\OneDrive\المستندات\C++\GUI\x64\Debug\GUI.exe
